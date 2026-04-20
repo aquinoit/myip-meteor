@@ -1,0 +1,15 @@
+{
+    "packages": {
+        "mongo": {
+            "options": {
+                "tlsAllowInvalidCertificates": true
+            }
+        }
+    },
+    "galaxy.meteor.com": {
+        "env": {
+            "MONGO_URL": "MONGO_URL",
+            "HTTP_FORWARDED_COUNT": "2"
+        }
+    }
+}
